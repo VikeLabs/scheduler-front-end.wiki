@@ -1,0 +1,1 @@
+The React components are organized using a variant of [atomic design](https://bradfrost.com/blog/post/atomic-web-design/). For simplicity templates aren't being used as this project shouldn't get too large to necessitate using them.
