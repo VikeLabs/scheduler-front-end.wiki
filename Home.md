@@ -1,3 +1,4 @@
 Welcome to the scheduler-front-end wiki!
 
-More to come! 
+[Instructions](https://github.com/VikeLabs/scheduler-front-end/wiki/Setup) for setting up VSCode
+
